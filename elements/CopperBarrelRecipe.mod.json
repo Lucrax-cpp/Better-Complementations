@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.BARREL",
+      "Items.COPPER_INGOT"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT",
+      "Blocks.BARREL",
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT",
+      "Items.COPPER_INGOT"
+    ],
+    "recipeReturnStack": "CUSTOM:CopperBarrel",
+    "name": "copper_barrel_recipe",
+    "namespace": "mod"
+  }
+}

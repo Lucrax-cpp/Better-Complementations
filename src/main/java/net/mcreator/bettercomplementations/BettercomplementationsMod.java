@@ -20,9 +20,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
-import net.mcreator.bettercomplementations.init.BettercomplementationsModTabs;
-import net.mcreator.bettercomplementations.init.BettercomplementationsModPotions;
-import net.mcreator.bettercomplementations.init.BettercomplementationsModItems;
+import net.mcreator.bettercomplementations.init.*;
 
 import javax.annotation.Nullable;
 
@@ -50,9 +48,12 @@ public class BettercomplementationsMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		BettercomplementationsModBlocks.REGISTRY.register(modEventBus);
+		BettercomplementationsModBlockEntities.REGISTRY.register(modEventBus);
 		BettercomplementationsModItems.REGISTRY.register(modEventBus);
 		BettercomplementationsModTabs.REGISTRY.register(modEventBus);
 		BettercomplementationsModPotions.REGISTRY.register(modEventBus);
+		BettercomplementationsModMenus.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

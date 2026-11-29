@@ -5,8 +5,11 @@ package net.mcreator.bettercomplementations.init;
 
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredHolder;
 
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.BlockItem;
 
 import net.mcreator.bettercomplementations.item.*;
 import net.mcreator.bettercomplementations.BettercomplementationsMod;
@@ -24,6 +27,7 @@ public class BettercomplementationsModItems {
 	public static final DeferredItem<Item> AMETHYST_AXE;
 	public static final DeferredItem<Item> AMETHYST_SHOVEL;
 	public static final DeferredItem<Item> AMETHYST_HOE;
+	public static final DeferredItem<Item> COPPER_BARREL;
 	static {
 		AMETHYST_ARMOR_HELMET = register("amethyst_armor_helmet", AmethystArmorItem.Helmet::new);
 		AMETHYST_ARMOR_CHESTPLATE = register("amethyst_armor_chestplate", AmethystArmorItem.Chestplate::new);
@@ -34,11 +38,20 @@ public class BettercomplementationsModItems {
 		AMETHYST_AXE = register("amethyst_axe", AmethsytAxeItem::new);
 		AMETHYST_SHOVEL = register("amethyst_shovel", AmethystShovelItem::new);
 		AMETHYST_HOE = register("amethyst_hoe", AmethystHoeItem::new);
+		COPPER_BARREL = block(BettercomplementationsModBlocks.COPPER_BARREL);
 	}
 
 	// Start of user code block custom items
 	// End of user code block custom items
 	private static <I extends Item> DeferredItem<I> register(String name, Function<Item.Properties, ? extends I> supplier) {
 		return REGISTRY.registerItem(name, supplier, Item.Properties::new);
+	}
+
+	private static DeferredItem<Item> block(DeferredHolder<Block, Block> block) {
+		return block(block, new Item.Properties());
+	}
+
+	private static DeferredItem<Item> block(DeferredHolder<Block, Block> block, Item.Properties properties) {
+		return REGISTRY.registerItem(block.getId().getPath(), prop -> new BlockItem(block.get(), prop), () -> properties);
 	}
 }

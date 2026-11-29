@@ -296,6 +296,116 @@
         ]
       },
       "path": "~/Blessed Water"
+    },
+    {
+      "name": "CopperBarrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/item/copper_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/block/copper_barrel_0.json",
+          "src/main/resources/data/bettercomplementations/loot_table/blocks/copper_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/CopperBarrelBlock.java",
+          "src/main/resources/assets/bettercomplementations/models/block/copper_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/entity/CopperBarrelBlockEntity.java",
+          "src/main/resources/assets/bettercomplementations/items/copper_barrel.json",
+          "src/main/resources/assets/bettercomplementations/blockstates/copper_barrel.json"
+        ]
+      },
+      "path": "~/Better Barrels/Copper Barrel"
+    },
+    {
+      "name": "CopperBarrelGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_barrel_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/client/gui/CopperBarrelGUIScreen.java",
+          "src/main/java/net/mcreator/bettercomplementations/world/inventory/CopperBarrelGUIMenu.java"
+        ]
+      },
+      "path": "~/Better Barrels/Copper Barrel"
+    },
+    {
+      "name": "CopperBarrelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_barrel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/advancement/recipes/copper_barrel_recipe.json",
+          "src/main/resources/data/bettercomplementations/recipe/copper_barrel_recipe.json"
+        ]
+      },
+      "path": "~/Better Barrels/Copper Barrel"
+    },
+    {
+      "name": "CopperBarrelOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_barrel_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/procedures/CopperBarrelOnBlockRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/Better Barrels/Copper Barrel"
+    },
+    {
+      "name": "CopperBarrelGUIisClosed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_barrel_gu_iis_closed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/procedures/CopperBarrelGUIisClosedProcedure.java"
+        ]
+      },
+      "path": "~/Better Barrels/Copper Barrel"
     }
   ],
   "variable_elements": [],
@@ -355,6 +465,12 @@
     ],
     "ITEMS:minecraft:hoes": [
       "~AmethystHoe@CUSTOM:AmethystHoe"
+    ],
+    "BLOCKS:minecraft:mineable/axe": [
+      "~CopperBarrel@CUSTOM:CopperBarrel"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~CopperBarrel@CUSTOM:CopperBarrel"
     ]
   },
   "tab_element_order": {},
@@ -375,13 +491,20 @@
       "item.minecraft.lingering_potion.effect.blessed_water": "Lingering of Blessed Water",
       "item.minecraft.tipped_arrow.effect.blessed_water": "Arrow Blessed Water",
       "item.minecraft.potion.effect.blessed_water": "Blessed Water",
-      "item.minecraft.splash_potion.effect.blessed_water": "Splash of Blessed Water"
+      "item.minecraft.splash_potion.effect.blessed_water": "Splash of Blessed Water",
+      "item.bettercomplementations.copper_barrel": "Copper Barrel",
+      "gui.bettercomplementations.copper_barrel_gui.label_copper_barrel": "Copper Barrel"
     }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModMenus.java",
+      "src/main/java/net/mcreator/bettercomplementations/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModScreens.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModPotions.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModBrewingRecipes.java",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModBlocks.java",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModBlockEntities.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModItems.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModTabs.java",
       "src/main/java/net/mcreator/bettercomplementations/BettercomplementationsMod.java",
@@ -409,13 +532,42 @@
       {
         "name": "Blessed Water",
         "children": []
+      },
+      {
+        "name": "Better Barrels",
+        "children": [
+          {
+            "name": "Copper Barrel",
+            "children": []
+          },
+          {
+            "name": "Iron Barrel",
+            "children": []
+          },
+          {
+            "name": "Gold Barrel",
+            "children": []
+          },
+          {
+            "name": "Amethyst Barrel",
+            "children": []
+          },
+          {
+            "name": "Diamond Barrel",
+            "children": []
+          },
+          {
+            "name": "Netherite Barrel",
+            "children": []
+          }
+        ]
       }
     ]
   },
   "workspaceSettings": {
     "modid": "bettercomplementations",
     "modName": "Better Complementations",
-    "version": "1.0.0",
+    "version": "0.1.0",
     "description": "A mod that adds complementations that make the game better.",
     "author": "Lucrax",
     "websiteURL": "https://github.com/Lucrax-cpp/Better-Complementations",

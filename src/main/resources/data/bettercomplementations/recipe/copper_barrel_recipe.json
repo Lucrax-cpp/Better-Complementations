@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:copper_ingot",
+    "b": "minecraft:barrel"
+  },
+  "result": {
+    "id": "bettercomplementations:copper_barrel",
+    "count": 1
+  }
+}
