@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:amethyst_shard",
+    "b": "bettercomplementations:gold_barrel"
+  },
+  "result": {
+    "id": "bettercomplementations:amethyst_barrel",
+    "count": 1
+  }
+}

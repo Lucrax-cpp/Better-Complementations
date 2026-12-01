@@ -16,5 +16,13 @@
   "item.minecraft.potion.effect.blessed_water": "Blessed Water",
   "item.minecraft.splash_potion.effect.blessed_water": "Splash of Blessed Water",
   "item.bettercomplementations.copper_barrel": "Copper Barrel",
-  "gui.bettercomplementations.copper_barrel_gui.label_copper_barrel": "Copper Barrel"
+  "gui.bettercomplementations.copper_barrel_gui.label_copper_barrel": "Copper Barrel",
+  "item.bettercomplementations.iron_barrel": "Iron Barrel",
+  "gui.bettercomplementations.iron_barrel_gui_1.page1_suffix": "",
+  "gui.bettercomplementations.iron_barrel_gui_1.page1_prefix": "",
+  "gui.bettercomplementations.iron_barrel_gui_1.label_copper_barrel": "Iron Barrel",
+  "gui.bettercomplementations.gold_barrel_gui.label_copper_barrel": "Gold Barrel",
+  "item.bettercomplementations.gold_barrel": "Gold Barrel",
+  "gui.bettercomplementations.amethyst_barrel_gui.label_copper_barrel": "Amethyst Barrel",
+  "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel"
 }

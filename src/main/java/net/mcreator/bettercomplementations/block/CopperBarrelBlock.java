@@ -1,8 +1,5 @@
 package net.mcreator.bettercomplementations.block;
 
-import net.minecraft.world.phys.shapes.VoxelShape;
-import net.minecraft.world.phys.shapes.Shapes;
-import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -31,7 +28,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.bettercomplementations.world.inventory.CopperBarrelGUIMenu;
-import net.mcreator.bettercomplementations.procedures.CopperBarrelOnBlockRightclickedProcedure;
+import net.mcreator.bettercomplementations.procedures.OpenBarrelProcedure;
 import net.mcreator.bettercomplementations.block.entity.CopperBarrelBlockEntity;
 
 import io.netty.buffer.Unpooled;
@@ -41,13 +38,8 @@ public class CopperBarrelBlock extends Block implements EntityBlock {
 	public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
 
 	public CopperBarrelBlock(BlockBehaviour.Properties properties) {
-		super(properties.mapColor(MapColor.WOOD).sound(SoundType.WOOD).strength(1f, 10f).requiresCorrectToolForDrops().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).ignitedByLava().instrument(NoteBlockInstrument.BASS));
+		super(properties.mapColor(MapColor.WOOD).sound(SoundType.WOOD).strength(2.5f).requiresCorrectToolForDrops().ignitedByLava().instrument(NoteBlockInstrument.BASS));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(OPEN, false));
-	}
-
-	@Override
-	public VoxelShape getVisualShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
-		return Shapes.empty();
 	}
 
 	@Override
@@ -100,7 +92,7 @@ public class CopperBarrelBlock extends Block implements EntityBlock {
 		double hitY = hit.getLocation().y;
 		double hitZ = hit.getLocation().z;
 		Direction direction = hit.getDirection();
-		CopperBarrelOnBlockRightclickedProcedure.execute(world, x, y, z);
+		OpenBarrelProcedure.execute(world, x, y, z);
 		return InteractionResult.SUCCESS;
 	}
 

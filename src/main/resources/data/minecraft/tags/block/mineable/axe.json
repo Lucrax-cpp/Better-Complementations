@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "bettercomplementations:copper_barrel"
+    "bettercomplementations:amethyst_barrel",
+    "bettercomplementations:iron_barrel",
+    "bettercomplementations:copper_barrel",
+    "bettercomplementations:gold_barrel"
   ]
 }

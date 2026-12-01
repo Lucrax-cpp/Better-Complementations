@@ -346,11 +346,11 @@
       "path": "~/Better Barrels/Copper Barrel"
     },
     {
-      "name": "CopperBarrelOnBlockRightclicked",
+      "name": "OpenBarrel",
       "type": "procedure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "copper_barrel_on_block_rightclicked",
+      "registry_name": "open_barrel",
       "metadata": {
         "dependencies": [
           {
@@ -371,17 +371,17 @@
           }
         ],
         "files": [
-          "src/main/java/net/mcreator/bettercomplementations/procedures/CopperBarrelOnBlockRightclickedProcedure.java"
+          "src/main/java/net/mcreator/bettercomplementations/procedures/OpenBarrelProcedure.java"
         ]
       },
-      "path": "~/Better Barrels/Copper Barrel"
+      "path": "~/Better Barrels"
     },
     {
-      "name": "CopperBarrelGUIisClosed",
+      "name": "CloseBarrel",
       "type": "procedure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "copper_barrel_gu_iis_closed",
+      "registry_name": "close_barrel",
       "metadata": {
         "dependencies": [
           {
@@ -402,10 +402,154 @@
           }
         ],
         "files": [
-          "src/main/java/net/mcreator/bettercomplementations/procedures/CopperBarrelGUIisClosedProcedure.java"
+          "src/main/java/net/mcreator/bettercomplementations/procedures/CloseBarrelProcedure.java"
         ]
       },
-      "path": "~/Better Barrels/Copper Barrel"
+      "path": "~/Better Barrels"
+    },
+    {
+      "name": "IronBarrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/item/iron_barrel.json",
+          "src/main/resources/assets/bettercomplementations/blockstates/iron_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/block/iron_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/block/iron_barrel_0.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/entity/IronBarrelBlockEntity.java",
+          "src/main/resources/assets/bettercomplementations/items/iron_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/IronBarrelBlock.java",
+          "src/main/resources/data/bettercomplementations/loot_table/blocks/iron_barrel.json"
+        ]
+      },
+      "path": "~/Better Barrels/Iron Barrel"
+    },
+    {
+      "name": "IronBarrelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_barrel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/advancement/recipes/iron_barrel_recipe.json",
+          "src/main/resources/data/bettercomplementations/recipe/iron_barrel_recipe.json"
+        ]
+      },
+      "path": "~/Better Barrels/Iron Barrel"
+    },
+    {
+      "name": "IronBarrelGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_barrel_gui_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/client/gui/IronBarrelGUIScreen.java",
+          "src/main/java/net/mcreator/bettercomplementations/world/inventory/IronBarrelGUIMenu.java"
+        ]
+      },
+      "path": "~/Better Barrels/Iron Barrel"
+    },
+    {
+      "name": "GoldBarrelGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_barrel_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/client/gui/GoldBarrelGUIScreen.java",
+          "src/main/java/net/mcreator/bettercomplementations/world/inventory/GoldBarrelGUIMenu.java"
+        ]
+      },
+      "path": "~/Better Barrels/Gold Barrel"
+    },
+    {
+      "name": "GoldBarrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/loot_table/blocks/gold_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/block/gold_barrel_0.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/entity/GoldBarrelBlockEntity.java",
+          "src/main/java/net/mcreator/bettercomplementations/block/GoldBarrelBlock.java",
+          "src/main/resources/assets/bettercomplementations/models/item/gold_barrel.json",
+          "src/main/resources/assets/bettercomplementations/items/gold_barrel.json",
+          "src/main/resources/assets/bettercomplementations/blockstates/gold_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/block/gold_barrel.json"
+        ]
+      },
+      "path": "~/Better Barrels/Gold Barrel"
+    },
+    {
+      "name": "GoldBarrelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_barrel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/recipe/gold_barrel_recipe.json",
+          "src/main/resources/data/bettercomplementations/advancement/recipes/gold_barrel_recipe.json"
+        ]
+      },
+      "path": "~/Better Barrels/Gold Barrel"
+    },
+    {
+      "name": "AmethystBarrelGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "amethyst_barrel_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/client/gui/AmethystBarrelGUIScreen.java",
+          "src/main/java/net/mcreator/bettercomplementations/world/inventory/AmethystBarrelGUIMenu.java"
+        ]
+      },
+      "path": "~/Better Barrels/Amethyst Barrel"
+    },
+    {
+      "name": "AmethsytBarrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "amethyst_barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/block/amethyst_barrel_0.json",
+          "src/main/resources/assets/bettercomplementations/blockstates/amethyst_barrel.json",
+          "src/main/resources/assets/bettercomplementations/items/amethyst_barrel.json",
+          "src/main/resources/data/bettercomplementations/loot_table/blocks/amethyst_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/AmethsytBarrelBlock.java",
+          "src/main/resources/assets/bettercomplementations/models/item/amethyst_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/entity/AmethsytBarrelBlockEntity.java",
+          "src/main/resources/assets/bettercomplementations/models/block/amethyst_barrel.json"
+        ]
+      },
+      "path": "~/Better Barrels/Amethyst Barrel"
+    },
+    {
+      "name": "AmethystBarrelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "amethyst_barrel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/advancement/recipes/amethyst_barrel_recipe.json",
+          "src/main/resources/data/bettercomplementations/recipe/amethyst_barrel_recipe.json"
+        ]
+      },
+      "path": "~/Better Barrels/Amethyst Barrel"
     }
   ],
   "variable_elements": [],
@@ -467,9 +611,9 @@
       "~AmethystHoe@CUSTOM:AmethystHoe"
     ],
     "BLOCKS:minecraft:mineable/axe": [
-      "~CopperBarrel@CUSTOM:CopperBarrel"
-    ],
-    "BLOCKS:minecraft:needs_stone_tool": [
+      "~AmethsytBarrel@CUSTOM:AmethsytBarrel",
+      "~GoldBarrel@CUSTOM:GoldBarrel",
+      "~IronBarrel@CUSTOM:IronBarrel",
       "~CopperBarrel@CUSTOM:CopperBarrel"
     ]
   },
@@ -493,7 +637,15 @@
       "item.minecraft.potion.effect.blessed_water": "Blessed Water",
       "item.minecraft.splash_potion.effect.blessed_water": "Splash of Blessed Water",
       "item.bettercomplementations.copper_barrel": "Copper Barrel",
-      "gui.bettercomplementations.copper_barrel_gui.label_copper_barrel": "Copper Barrel"
+      "gui.bettercomplementations.copper_barrel_gui.label_copper_barrel": "Copper Barrel",
+      "item.bettercomplementations.iron_barrel": "Iron Barrel",
+      "gui.bettercomplementations.iron_barrel_gui_1.page1_suffix": "",
+      "gui.bettercomplementations.iron_barrel_gui_1.page1_prefix": "",
+      "gui.bettercomplementations.iron_barrel_gui_1.label_copper_barrel": "Iron Barrel",
+      "gui.bettercomplementations.gold_barrel_gui.label_copper_barrel": "Gold Barrel",
+      "item.bettercomplementations.gold_barrel": "Gold Barrel",
+      "gui.bettercomplementations.amethyst_barrel_gui.label_copper_barrel": "Amethyst Barrel",
+      "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel"
     }
   },
   "metadata": {
@@ -567,7 +719,7 @@
   "workspaceSettings": {
     "modid": "bettercomplementations",
     "modName": "Better Complementations",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "A mod that adds complementations that make the game better.",
     "author": "Lucrax",
     "websiteURL": "https://github.com/Lucrax-cpp/Better-Complementations",

@@ -33,6 +33,9 @@ public class BettercomplementationsModTabs {
 			tabData.accept(BettercomplementationsModItems.AMETHYST_HOE.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
 			tabData.accept(BettercomplementationsModBlocks.COPPER_BARREL.get().asItem());
+			tabData.accept(BettercomplementationsModBlocks.IRON_BARREL.get().asItem());
+			tabData.accept(BettercomplementationsModBlocks.GOLD_BARREL.get().asItem());
+			tabData.accept(BettercomplementationsModBlocks.AMETHYST_BARREL.get().asItem());
 		}
 	}
 }

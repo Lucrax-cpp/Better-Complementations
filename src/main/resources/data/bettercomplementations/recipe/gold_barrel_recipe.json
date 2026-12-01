@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "bettercomplementations:iron_barrel"
+  },
+  "result": {
+    "id": "bettercomplementations:gold_barrel",
+    "count": 1
+  }
+}

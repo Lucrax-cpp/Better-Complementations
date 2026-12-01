@@ -712,7 +712,7 @@
         }
       }
     ],
-    "onClosed": "CopperBarrelGUIisClosed",
+    "onClosed": "CloseBarrel",
     "gridSettings": {
       "sx": 41,
       "sy": 37,

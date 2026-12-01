@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.BARREL",
+      "Items.AMETHYST_SHARD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD",
+      "CUSTOM:GoldBarrel",
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD",
+      "Items.AMETHYST_SHARD"
+    ],
+    "recipeReturnStack": "CUSTOM:AmethsytBarrel",
+    "name": "amethyst_barrel_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "bettercomplementations:block/gold_barrel_side",
+    "up": "bettercomplementations:block/gold_barrel_side",
+    "north": "minecraft:block/barrel_top_open",
+    "east": "bettercomplementations:block/gold_barrel_vertically_side",
+    "south": "minecraft:block/barrel_bottom",
+    "west": "bettercomplementations:block/gold_barrel_vertically_side",
+    "particle": "bettercomplementations:block/gold_barrel_side"
+  }
+}

@@ -25,7 +25,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.BlockPos;
 
-import net.mcreator.bettercomplementations.procedures.CopperBarrelGUIisClosedProcedure;
+import net.mcreator.bettercomplementations.procedures.CloseBarrelProcedure;
 import net.mcreator.bettercomplementations.init.BettercomplementationsModMenus;
 
 import java.util.function.Supplier;
@@ -406,7 +406,7 @@ public class CopperBarrelGUIMenu extends AbstractContainerMenu implements Better
 	@Override
 	public void removed(Player playerIn) {
 		super.removed(playerIn);
-		CopperBarrelGUIisClosedProcedure.execute(world, x, y, z);
+		CloseBarrelProcedure.execute(world, x, y, z);
 		if (!bound && playerIn instanceof ServerPlayer serverPlayer) {
 			if (!serverPlayer.isAlive() || serverPlayer.hasDisconnected()) {
 				for (int j = 0; j < internal.size(); ++j) {
