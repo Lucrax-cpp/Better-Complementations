@@ -5,11 +5,11 @@
     "potionName": "Blessed Water",
     "splashName": "Splash of Blessed Water",
     "lingeringName": "Lingering of Blessed Water",
-    "arrowName": "Arrow Blessed Water",
+    "arrowName": "Arrow of Blessed Water",
     "effects": [
       {
         "effect": "NIGHT_VISION",
-        "duration": 300,
+        "duration": 2400,
         "infinite": false,
         "amplifier": 0,
         "ambient": false,
@@ -17,7 +17,7 @@
       },
       {
         "effect": "ABSORPTION",
-        "duration": 300,
+        "duration": 2400,
         "infinite": false,
         "amplifier": 1,
         "ambient": false,
@@ -25,7 +25,7 @@
       },
       {
         "effect": "HEALTH_BOOST",
-        "duration": 300,
+        "duration": 2400,
         "infinite": false,
         "amplifier": 1,
         "ambient": false,

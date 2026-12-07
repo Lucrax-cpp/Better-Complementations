@@ -598,6 +598,26 @@
         ]
       },
       "path": "~/Better Barrels/Diamond Barrel"
+    },
+    {
+      "name": "ApplyBlessedWaterOverlay",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apply_blessed_water_overlay",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/procedures/ApplyBlessedWaterOverlayProcedure.java"
+        ]
+      },
+      "path": "~/Blessed Water"
     }
   ],
   "variable_elements": [],
@@ -682,7 +702,7 @@
       "advancements.got_a_shiny.title": "Got A Shiny!",
       "advancements.got_a_shiny.descr": "Get all of the Amethyst armor and tools",
       "item.minecraft.lingering_potion.effect.blessed_water": "Lingering of Blessed Water",
-      "item.minecraft.tipped_arrow.effect.blessed_water": "Arrow Blessed Water",
+      "item.minecraft.tipped_arrow.effect.blessed_water": "Arrow of Blessed Water",
       "item.minecraft.potion.effect.blessed_water": "Blessed Water",
       "item.minecraft.splash_potion.effect.blessed_water": "Splash of Blessed Water",
       "item.bettercomplementations.copper_barrel": "Copper Barrel",
