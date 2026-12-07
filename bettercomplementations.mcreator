@@ -550,6 +550,54 @@
         ]
       },
       "path": "~/Better Barrels/Amethyst Barrel"
+    },
+    {
+      "name": "DiamondBarrelGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamond_barrel_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/world/inventory/DiamondBarrelGUIMenu.java",
+          "src/main/java/net/mcreator/bettercomplementations/client/gui/DiamondBarrelGUIScreen.java"
+        ]
+      },
+      "path": "~/Better Barrels/Diamond Barrel"
+    },
+    {
+      "name": "DiamondBarrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamond_barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/blockstates/diamond_barrel.json",
+          "src/main/resources/assets/bettercomplementations/items/diamond_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/entity/DiamondBarrelBlockEntity.java",
+          "src/main/resources/assets/bettercomplementations/models/block/diamond_barrel_0.json",
+          "src/main/resources/assets/bettercomplementations/models/block/diamond_barrel.json",
+          "src/main/resources/assets/bettercomplementations/models/item/diamond_barrel.json",
+          "src/main/java/net/mcreator/bettercomplementations/block/DiamondBarrelBlock.java",
+          "src/main/resources/data/bettercomplementations/loot_table/blocks/diamond_barrel.json"
+        ]
+      },
+      "path": "~/Better Barrels/Diamond Barrel"
+    },
+    {
+      "name": "DiamondBarrelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamond_barrel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/recipe/diamond_barrel_recipe.json",
+          "src/main/resources/data/bettercomplementations/advancement/recipes/diamond_barrel_recipe.json"
+        ]
+      },
+      "path": "~/Better Barrels/Diamond Barrel"
     }
   ],
   "variable_elements": [],
@@ -611,6 +659,7 @@
       "~AmethystHoe@CUSTOM:AmethystHoe"
     ],
     "BLOCKS:minecraft:mineable/axe": [
+      "~DiamondBarrel@CUSTOM:DiamondBarrel",
       "~AmethsytBarrel@CUSTOM:AmethsytBarrel",
       "~GoldBarrel@CUSTOM:GoldBarrel",
       "~IronBarrel@CUSTOM:IronBarrel",
@@ -645,7 +694,9 @@
       "gui.bettercomplementations.gold_barrel_gui.label_copper_barrel": "Gold Barrel",
       "item.bettercomplementations.gold_barrel": "Gold Barrel",
       "gui.bettercomplementations.amethyst_barrel_gui.label_copper_barrel": "Amethyst Barrel",
-      "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel"
+      "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel",
+      "gui.bettercomplementations.diamond_barrel_gui.label_copper_barrel": "Diamond Barrel",
+      "item.bettercomplementations.diamond_barrel": "Diamond Barrel"
     }
   },
   "metadata": {
@@ -706,10 +757,6 @@
           },
           {
             "name": "Diamond Barrel",
-            "children": []
-          },
-          {
-            "name": "Netherite Barrel",
             "children": []
           }
         ]

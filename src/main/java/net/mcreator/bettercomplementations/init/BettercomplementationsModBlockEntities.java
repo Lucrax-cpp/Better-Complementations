@@ -18,6 +18,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 
 import net.mcreator.bettercomplementations.block.entity.IronBarrelBlockEntity;
 import net.mcreator.bettercomplementations.block.entity.GoldBarrelBlockEntity;
+import net.mcreator.bettercomplementations.block.entity.DiamondBarrelBlockEntity;
 import net.mcreator.bettercomplementations.block.entity.CopperBarrelBlockEntity;
 import net.mcreator.bettercomplementations.block.entity.AmethsytBarrelBlockEntity;
 import net.mcreator.bettercomplementations.BettercomplementationsMod;
@@ -29,6 +30,7 @@ public class BettercomplementationsModBlockEntities {
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<IronBarrelBlockEntity>> IRON_BARREL = register("iron_barrel", BettercomplementationsModBlocks.IRON_BARREL, IronBarrelBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<GoldBarrelBlockEntity>> GOLD_BARREL = register("gold_barrel", BettercomplementationsModBlocks.GOLD_BARREL, GoldBarrelBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AmethsytBarrelBlockEntity>> AMETHYST_BARREL = register("amethyst_barrel", BettercomplementationsModBlocks.AMETHYST_BARREL, AmethsytBarrelBlockEntity::new);
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<DiamondBarrelBlockEntity>> DIAMOND_BARREL = register("diamond_barrel", BettercomplementationsModBlocks.DIAMOND_BARREL, DiamondBarrelBlockEntity::new);
 
 	// Start of user code block custom block entities
 	// End of user code block custom block entities
@@ -42,5 +44,6 @@ public class BettercomplementationsModBlockEntities {
 		event.registerBlockEntity(Capabilities.Item.BLOCK, IRON_BARREL.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, GOLD_BARREL.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, AMETHYST_BARREL.get(), WorldlyContainerWrapper::new);
+		event.registerBlockEntity(Capabilities.Item.BLOCK, DIAMOND_BARREL.get(), WorldlyContainerWrapper::new);
 	}
 }

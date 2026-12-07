@@ -31,6 +31,7 @@ public class BettercomplementationsModItems {
 	public static final DeferredItem<Item> IRON_BARREL;
 	public static final DeferredItem<Item> GOLD_BARREL;
 	public static final DeferredItem<Item> AMETHYST_BARREL;
+	public static final DeferredItem<Item> DIAMOND_BARREL;
 	static {
 		AMETHYST_ARMOR_HELMET = register("amethyst_armor_helmet", AmethystArmorItem.Helmet::new);
 		AMETHYST_ARMOR_CHESTPLATE = register("amethyst_armor_chestplate", AmethystArmorItem.Chestplate::new);
@@ -45,6 +46,7 @@ public class BettercomplementationsModItems {
 		IRON_BARREL = block(BettercomplementationsModBlocks.IRON_BARREL);
 		GOLD_BARREL = block(BettercomplementationsModBlocks.GOLD_BARREL);
 		AMETHYST_BARREL = block(BettercomplementationsModBlocks.AMETHYST_BARREL);
+		DIAMOND_BARREL = block(BettercomplementationsModBlocks.DIAMOND_BARREL);
 	}
 
 	// Start of user code block custom items

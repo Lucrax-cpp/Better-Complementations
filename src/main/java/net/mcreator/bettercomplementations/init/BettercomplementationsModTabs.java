@@ -36,6 +36,7 @@ public class BettercomplementationsModTabs {
 			tabData.accept(BettercomplementationsModBlocks.IRON_BARREL.get().asItem());
 			tabData.accept(BettercomplementationsModBlocks.GOLD_BARREL.get().asItem());
 			tabData.accept(BettercomplementationsModBlocks.AMETHYST_BARREL.get().asItem());
+			tabData.accept(BettercomplementationsModBlocks.DIAMOND_BARREL.get().asItem());
 		}
 	}
 }

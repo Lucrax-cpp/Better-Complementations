@@ -10,6 +10,7 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.mcreator.bettercomplementations.client.gui.IronBarrelGUIScreen;
 import net.mcreator.bettercomplementations.client.gui.GoldBarrelGUIScreen;
+import net.mcreator.bettercomplementations.client.gui.DiamondBarrelGUIScreen;
 import net.mcreator.bettercomplementations.client.gui.CopperBarrelGUIScreen;
 import net.mcreator.bettercomplementations.client.gui.AmethystBarrelGUIScreen;
 
@@ -21,6 +22,7 @@ public class BettercomplementationsModScreens {
 		event.register(BettercomplementationsModMenus.IRON_BARREL_GUI_1.get(), IronBarrelGUIScreen::new);
 		event.register(BettercomplementationsModMenus.GOLD_BARREL_GUI.get(), GoldBarrelGUIScreen::new);
 		event.register(BettercomplementationsModMenus.AMETHYST_BARREL_GUI.get(), AmethystBarrelGUIScreen::new);
+		event.register(BettercomplementationsModMenus.DIAMOND_BARREL_GUI.get(), DiamondBarrelGUIScreen::new);
 	}
 
 	public interface ScreenAccessor {

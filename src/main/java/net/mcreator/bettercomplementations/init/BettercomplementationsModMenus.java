@@ -18,6 +18,7 @@ import net.minecraft.client.Minecraft;
 
 import net.mcreator.bettercomplementations.world.inventory.IronBarrelGUIMenu;
 import net.mcreator.bettercomplementations.world.inventory.GoldBarrelGUIMenu;
+import net.mcreator.bettercomplementations.world.inventory.DiamondBarrelGUIMenu;
 import net.mcreator.bettercomplementations.world.inventory.CopperBarrelGUIMenu;
 import net.mcreator.bettercomplementations.world.inventory.AmethystBarrelGUIMenu;
 import net.mcreator.bettercomplementations.network.MenuStateUpdateMessage;
@@ -31,6 +32,7 @@ public class BettercomplementationsModMenus {
 	public static final DeferredHolder<MenuType<?>, MenuType<IronBarrelGUIMenu>> IRON_BARREL_GUI_1 = REGISTRY.register("iron_barrel_gui_1", () -> IMenuTypeExtension.create(IronBarrelGUIMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<GoldBarrelGUIMenu>> GOLD_BARREL_GUI = REGISTRY.register("gold_barrel_gui", () -> IMenuTypeExtension.create(GoldBarrelGUIMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<AmethystBarrelGUIMenu>> AMETHYST_BARREL_GUI = REGISTRY.register("amethyst_barrel_gui", () -> IMenuTypeExtension.create(AmethystBarrelGUIMenu::new));
+	public static final DeferredHolder<MenuType<?>, MenuType<DiamondBarrelGUIMenu>> DIAMOND_BARREL_GUI = REGISTRY.register("diamond_barrel_gui", () -> IMenuTypeExtension.create(DiamondBarrelGUIMenu::new));
 
 	public interface MenuAccessor {
 		Map<String, Object> getMenuState();
