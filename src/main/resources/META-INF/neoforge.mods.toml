@@ -4,9 +4,10 @@ license="MIT License"
 
 [[mods]]
 modId="bettercomplementations"
-version="0.2.0"
+version="0.3"
 displayName="Better Complementations"
 displayURL="https://github.com/Lucrax-cpp/Better-Complementations"
+logoFile="logo.png"
 credits="Mod made in MCreator"
 authors="Lucrax"
 description="A mod that adds complementations that make the game better."

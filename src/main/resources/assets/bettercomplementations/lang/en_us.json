@@ -26,5 +26,6 @@
   "gui.bettercomplementations.amethyst_barrel_gui.label_copper_barrel": "Amethyst Barrel",
   "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel",
   "gui.bettercomplementations.diamond_barrel_gui.label_copper_barrel": "Diamond Barrel",
-  "item.bettercomplementations.diamond_barrel": "Diamond Barrel"
+  "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
+  "item_group.bettercomplementations.better_complementations": "Better Complementations"
 }

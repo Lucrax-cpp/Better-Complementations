@@ -600,24 +600,14 @@
       "path": "~/Better Barrels/Diamond Barrel"
     },
     {
-      "name": "ApplyBlessedWaterOverlay",
-      "type": "procedure",
+      "name": "BetterComplementations",
+      "type": "tab",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "apply_blessed_water_overlay",
+      "registry_name": "better_complementations",
       "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "return_type": "logic",
-        "files": [
-          "src/main/java/net/mcreator/bettercomplementations/procedures/ApplyBlessedWaterOverlayProcedure.java"
-        ]
-      },
-      "path": "~/Blessed Water"
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
@@ -642,14 +632,12 @@
     "ITEMS:bettercomplementations:amethyst_axe_repair_items": [
       "~AmethsytAxe@Items.AMETHYST_SHARD"
     ],
-    "ENCHANTMENTS:minecraft:tradeable": [
-      "~Smelter@CUSTOM:Smelter"
-    ],
-    "ENCHANTMENTS:minecraft:on_random_loot": [
-      "~Smelter@CUSTOM:Smelter"
-    ],
-    "ENCHANTMENTS:minecraft:treasure": [
-      "~Smelter@CUSTOM:Smelter"
+    "BLOCKS:minecraft:mineable/axe": [
+      "~DiamondBarrel@CUSTOM:DiamondBarrel",
+      "~AmethsytBarrel@CUSTOM:AmethsytBarrel",
+      "~GoldBarrel@CUSTOM:GoldBarrel",
+      "~IronBarrel@CUSTOM:IronBarrel",
+      "~CopperBarrel@CUSTOM:CopperBarrel"
     ],
     "ITEMS:minecraft:head_armor": [
       "~AmethystArmor@CUSTOM:AmethystArmor.helmet"
@@ -678,15 +666,31 @@
     "ITEMS:minecraft:hoes": [
       "~AmethystHoe@CUSTOM:AmethystHoe"
     ],
-    "BLOCKS:minecraft:mineable/axe": [
-      "~DiamondBarrel@CUSTOM:DiamondBarrel",
-      "~AmethsytBarrel@CUSTOM:AmethsytBarrel",
-      "~GoldBarrel@CUSTOM:GoldBarrel",
-      "~IronBarrel@CUSTOM:IronBarrel",
-      "~CopperBarrel@CUSTOM:CopperBarrel"
+    "ENCHANTMENTS:minecraft:tradeable": [
+      "~Smelter@CUSTOM:Smelter"
+    ],
+    "ENCHANTMENTS:minecraft:on_random_loot": [
+      "~Smelter@CUSTOM:Smelter"
+    ],
+    "ENCHANTMENTS:minecraft:treasure": [
+      "~Smelter@CUSTOM:Smelter"
     ]
   },
-  "tab_element_order": {},
+  "tab_element_order": {
+    "CUSTOM:BetterComplementations": [
+      "AmethystArmor",
+      "AmethystSword",
+      "AmethsytAxe",
+      "AmethystPickaxe",
+      "AmethystShovel",
+      "AmethystHoe",
+      "CopperBarrel",
+      "IronBarrel",
+      "GoldBarrel",
+      "AmethsytBarrel",
+      "DiamondBarrel"
+    ]
+  },
   "language_map": {
     "en_us": {
       "enchantment.bettercomplementations.smelt": "Smelt",
@@ -716,7 +720,8 @@
       "gui.bettercomplementations.amethyst_barrel_gui.label_copper_barrel": "Amethyst Barrel",
       "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel",
       "gui.bettercomplementations.diamond_barrel_gui.label_copper_barrel": "Diamond Barrel",
-      "item.bettercomplementations.diamond_barrel": "Diamond Barrel"
+      "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
+      "item_group.bettercomplementations.better_complementations": "Better Complementations"
     }
   },
   "metadata": {
@@ -786,12 +791,13 @@
   "workspaceSettings": {
     "modid": "bettercomplementations",
     "modName": "Better Complementations",
-    "version": "0.2.0",
+    "version": "0.3",
     "description": "A mod that adds complementations that make the game better.",
     "author": "Lucrax",
     "websiteURL": "https://github.com/Lucrax-cpp/Better-Complementations",
     "license": "MIT License",
     "serverSideOnly": false,
+    "modPicture": "639274121783248776",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],

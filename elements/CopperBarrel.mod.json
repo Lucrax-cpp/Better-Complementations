@@ -90,7 +90,7 @@
     "rarity": "COMMON",
     "immuneToFire": false,
     "creativeTabs": [
-      "TRANSPORTATION"
+      "CUSTOM:BetterComplementations"
     ],
     "destroyTool": "axe",
     "customDrop": "",
