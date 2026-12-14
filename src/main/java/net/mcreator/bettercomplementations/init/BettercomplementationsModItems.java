@@ -8,6 +8,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 
@@ -32,6 +33,7 @@ public class BettercomplementationsModItems {
 	public static final DeferredItem<Item> GOLD_BARREL;
 	public static final DeferredItem<Item> AMETHYST_BARREL;
 	public static final DeferredItem<Item> DIAMOND_BARREL;
+	public static final DeferredItem<Item> DEATHSTALKER_SCORPION_SPAWN_EGG;
 	static {
 		AMETHYST_ARMOR_HELMET = register("amethyst_armor_helmet", AmethystArmorItem.Helmet::new);
 		AMETHYST_ARMOR_CHESTPLATE = register("amethyst_armor_chestplate", AmethystArmorItem.Chestplate::new);
@@ -47,6 +49,7 @@ public class BettercomplementationsModItems {
 		GOLD_BARREL = block(BettercomplementationsModBlocks.GOLD_BARREL);
 		AMETHYST_BARREL = block(BettercomplementationsModBlocks.AMETHYST_BARREL);
 		DIAMOND_BARREL = block(BettercomplementationsModBlocks.DIAMOND_BARREL);
+		DEATHSTALKER_SCORPION_SPAWN_EGG = register("deathstalker_scorpion_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(BettercomplementationsModEntities.DEATHSTALKER_SCORPION.get())));
 	}
 
 	// Start of user code block custom items

@@ -608,6 +608,23 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "DeathstalkerScorpion",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deathstalker_scorpion",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/item/deathstalker_scorpion_spawn_egg.json",
+          "src/main/resources/data/bettercomplementations/neoforge/biome_modifier/deathstalker_scorpion_biome_modifier.json",
+          "src/main/resources/assets/bettercomplementations/items/deathstalker_scorpion_spawn_egg.json",
+          "src/main/java/net/mcreator/bettercomplementations/entity/DeathstalkerScorpionEntity.java",
+          "src/main/java/net/mcreator/bettercomplementations/client/renderer/DeathstalkerScorpionRenderer.java"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion"
     }
   ],
   "variable_elements": [],
@@ -674,6 +691,9 @@
     ],
     "ENCHANTMENTS:minecraft:treasure": [
       "~Smelter@CUSTOM:Smelter"
+    ],
+    "ENTITIES:minecraft:arthropod": [
+      "~DeathstalkerScorpion@CUSTOM:DeathstalkerScorpion"
     ]
   },
   "tab_element_order": {
@@ -688,7 +708,8 @@
       "IronBarrel",
       "GoldBarrel",
       "AmethsytBarrel",
-      "DiamondBarrel"
+      "DiamondBarrel",
+      "DeathstalkerScorpion"
     ]
   },
   "language_map": {
@@ -721,7 +742,9 @@
       "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel",
       "gui.bettercomplementations.diamond_barrel_gui.label_copper_barrel": "Diamond Barrel",
       "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
-      "item_group.bettercomplementations.better_complementations": "Better Complementations"
+      "item_group.bettercomplementations.better_complementations": "Better Complementations",
+      "item.bettercomplementations.deathstalker_scorpion_spawn_egg": "Deathstalker Scorpion Spawn Egg",
+      "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion"
     }
   },
   "metadata": {
@@ -734,11 +757,14 @@
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModBlocks.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModBlockEntities.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModItems.java",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModEntities.java",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModEntityRenderers.java",
       "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModTabs.java",
       "src/main/java/net/mcreator/bettercomplementations/BettercomplementationsMod.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta",
-      "src/main/resources/META-INF/accesstransformer.cfg"
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/bettercomplementations/init/BettercomplementationsModModels.java"
     ]
   },
   "foldersRoot": {
@@ -782,6 +808,15 @@
           },
           {
             "name": "Diamond Barrel",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Entities",
+        "children": [
+          {
+            "name": "Deathstalker Scorpion",
             "children": []
           }
         ]

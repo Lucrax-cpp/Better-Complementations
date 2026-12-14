@@ -27,5 +27,7 @@
   "item.bettercomplementations.amethyst_barrel": "Amethyst Barrel",
   "gui.bettercomplementations.diamond_barrel_gui.label_copper_barrel": "Diamond Barrel",
   "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
-  "item_group.bettercomplementations.better_complementations": "Better Complementations"
+  "item_group.bettercomplementations.better_complementations": "Better Complementations",
+  "item.bettercomplementations.deathstalker_scorpion_spawn_egg": "Deathstalker Scorpion Spawn Egg",
+  "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion"
 }

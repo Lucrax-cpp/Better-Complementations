@@ -51,6 +51,7 @@ public class BettercomplementationsMod {
 		BettercomplementationsModBlocks.REGISTRY.register(modEventBus);
 		BettercomplementationsModBlockEntities.REGISTRY.register(modEventBus);
 		BettercomplementationsModItems.REGISTRY.register(modEventBus);
+		BettercomplementationsModEntities.REGISTRY.register(modEventBus);
 		BettercomplementationsModTabs.REGISTRY.register(modEventBus);
 		BettercomplementationsModPotions.REGISTRY.register(modEventBus);
 		BettercomplementationsModMenus.REGISTRY.register(modEventBus);
