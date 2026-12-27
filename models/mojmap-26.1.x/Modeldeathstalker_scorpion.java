@@ -25,6 +25,8 @@ public class Modeldeathstalker_scorpion<T extends Entity> extends EntityModel<T>
 	private final ModelPart arm1;
 	private final ModelPart arm2;
 	private final ModelPart mouth;
+	private final ModelPart rightmouth;
+	private final ModelPart leftmouth;
 
 	public Modeldeathstalker_scorpion(ModelPart root) {
 		this.tail = root.getChild("tail");
@@ -45,6 +47,8 @@ public class Modeldeathstalker_scorpion<T extends Entity> extends EntityModel<T>
 		this.arm1 = this.arms.getChild("arm1");
 		this.arm2 = this.arms.getChild("arm2");
 		this.mouth = root.getChild("mouth");
+		this.rightmouth = this.mouth.getChild("rightmouth");
+		this.leftmouth = this.mouth.getChild("leftmouth");
 	}
 
 	public static LayerDefinition createBodyLayer() {
@@ -83,7 +87,7 @@ public class Modeldeathstalker_scorpion<T extends Entity> extends EntityModel<T>
 						.addBox(-2.0F, -1.0F, -3.0F, 3.0F, 3.0F, 2.0F, new CubeDeformation(0.0F)).texOffs(28, 36)
 						.addBox(-2.0F, 2.0F, -3.0F, 1.0F, 2.0F, 1.0F, new CubeDeformation(0.0F)).texOffs(28, 39)
 						.addBox(-1.0F, 4.0F, -3.0F, 1.0F, 1.0F, 1.0F, new CubeDeformation(0.0F)),
-				PartPose.offset(0.0F, -17.0F, -21.0F));
+				PartPose.offsetAndRotation(0.0F, -17.0F, -21.0F, -1.0472F, 0.0F, 0.0F));
 
 		PartDefinition body = partdefinition.addOrReplaceChild("body",
 				CubeListBuilder.create().texOffs(0, 0)
@@ -246,17 +250,29 @@ public class Modeldeathstalker_scorpion<T extends Entity> extends EntityModel<T>
 		PartDefinition mouth = partdefinition.addOrReplaceChild("mouth", CubeListBuilder.create(),
 				PartPose.offset(0.0F, 24.0F, 0.0F));
 
-		PartDefinition mouth_2_r1 = mouth.addOrReplaceChild("mouth_2_r1",
-				CubeListBuilder.create().texOffs(78, 58).addBox(-5.0735F, -1.2686F, -0.8137F, 5.0F, 3.0F, 2.0F,
-						new CubeDeformation(0.0F)),
-				PartPose.offsetAndRotation(4.9154F, -11.988F, -13.383F, -0.0314F, -0.1222F, -0.0436F));
+		PartDefinition rightmouth = mouth.addOrReplaceChild("rightmouth", CubeListBuilder.create(),
+				PartPose.offset(-5.0F, -12.0F, -13.0F));
 
-		PartDefinition mouth_1_r1 = mouth.addOrReplaceChild("mouth_1_r1",
+		PartDefinition mouth_1_r1 = rightmouth.addOrReplaceChild("mouth_1_r1",
 				CubeListBuilder.create().texOffs(66, 30).addBox(0.1749F, -1.1617F, -1.4374F, 5.0F, 3.0F, 2.0F,
 						new CubeDeformation(0.0F)),
-				PartPose.offsetAndRotation(-5.0F, -12.0F, -13.0F, -0.0314F, 0.1222F, 0.0436F));
+				PartPose.offsetAndRotation(0.0F, 0.0F, 0.0F, -0.0314F, 0.1222F, 0.0436F));
+
+		PartDefinition leftmouth = mouth.addOrReplaceChild("leftmouth", CubeListBuilder.create(),
+				PartPose.offset(5.0F, -12.0F, -13.0F));
+
+		PartDefinition mouth_2_r1 = leftmouth.addOrReplaceChild("mouth_2_r1",
+				CubeListBuilder.create().texOffs(78, 58).addBox(-5.0735F, -1.2686F, -0.8137F, 5.0F, 3.0F, 2.0F,
+						new CubeDeformation(0.0F)),
+				PartPose.offsetAndRotation(-0.0846F, 0.012F, -0.383F, -0.0314F, -0.1222F, -0.0436F));
 
 		return LayerDefinition.create(meshdefinition, 128, 128);
+	}
+
+	@Override
+	public void setupAnim(Entity entity, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw,
+			float headPitch) {
+
 	}
 
 	@Override
@@ -265,9 +281,5 @@ public class Modeldeathstalker_scorpion<T extends Entity> extends EntityModel<T>
 		tail.render(poseStack, vertexConsumer, packedLight, packedOverlay, red, green, blue, alpha);
 		body.render(poseStack, vertexConsumer, packedLight, packedOverlay, red, green, blue, alpha);
 		mouth.render(poseStack, vertexConsumer, packedLight, packedOverlay, red, green, blue, alpha);
-	}
-
-	public void setupAnim(T entity, float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw,
-			float headPitch) {
 	}
 }
