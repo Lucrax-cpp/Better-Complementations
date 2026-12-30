@@ -625,6 +625,145 @@
         ]
       },
       "path": "~/Entities/Deathstalker Scorpion"
+    },
+    {
+      "name": "ScorpionStinger",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scorpion_stinger",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/item/scorpion_stinger.json",
+          "src/main/java/net/mcreator/bettercomplementations/item/ScorpionStingerItem.java",
+          "src/main/resources/assets/bettercomplementations/models/item/scorpion_stinger_gui.json",
+          "src/main/resources/assets/bettercomplementations/items/scorpion_stinger.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Items"
+    },
+    {
+      "name": "ScorpionExoskeleton",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scorpion_exoskeleton",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/item/ScorpionExoskeletonItem.java",
+          "src/main/resources/assets/bettercomplementations/items/scorpion_exoskeleton.json",
+          "src/main/resources/assets/bettercomplementations/models/item/scorpion_exoskeleton.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Items"
+    },
+    {
+      "name": "DeathstalkerScorpionLoot",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deathstalker_scorpion_loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/loot_table/entities/deathstalker_scorpion.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion"
+    },
+    {
+      "name": "PoisonFinishesUsing",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_finishes_using",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/procedures/PoisonFinishesUsingProcedure.java"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion"
+    },
+    {
+      "name": "Poison",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/models/item/poison.json",
+          "src/main/resources/assets/bettercomplementations/items/poison.json",
+          "src/main/java/net/mcreator/bettercomplementations/item/PoisonItem.java"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Items"
+    },
+    {
+      "name": "PoisonRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/advancement/recipes/poison_recipe.json",
+          "src/main/resources/data/bettercomplementations/recipe/poison_recipe.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Recipes"
+    },
+    {
+      "name": "PoisonRecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_recipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/bettercomplementations/advancement/recipes/poison_recipe_2.json",
+          "src/main/resources/data/bettercomplementations/recipe/poison_recipe_2.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Recipes"
+    },
+    {
+      "name": "PoisonBottleRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_bottle_recipe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/bettercomplementations/recipe/brewing/PoisonBottleRecipeBrewingRecipe.java"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Recipes"
+    },
+    {
+      "name": "ExoskeletonBoots",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "exoskeleton_boots",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/bettercomplementations/items/exoskeleton_boots_helmet.json",
+          "src/main/resources/assets/bettercomplementations/items/exoskeleton_boots_chestplate.json",
+          "src/main/resources/assets/bettercomplementations/models/item/exoskeleton_boots_boots.json",
+          "src/main/java/net/mcreator/bettercomplementations/item/ExoskeletonBootsItem.java",
+          "src/main/resources/assets/bettercomplementations/equipment/exoskeleton_boots.json",
+          "src/main/resources/assets/bettercomplementations/items/exoskeleton_boots_leggings.json",
+          "src/main/java/net/mcreator/bettercomplementations/client/renderer/item/ExoskeletonBootsArmor.java",
+          "src/main/resources/assets/bettercomplementations/items/exoskeleton_boots_boots.json"
+        ]
+      },
+      "path": "~/Entities/Deathstalker Scorpion/Armor"
     }
   ],
   "variable_elements": [],
@@ -639,7 +778,6 @@
     "ITEMS:bettercomplementations:amethyst_pickaxe_repair_items": [
       "~AmethystPickaxe@Items.AMETHYST_SHARD"
     ],
-    "ITEMS:bettercomplementations:amethsyt_axe_repair_items": [],
     "ITEMS:bettercomplementations:amethyst_shovel_repair_items": [
       "~AmethystShovel@Items.AMETHYST_SHARD"
     ],
@@ -666,6 +804,7 @@
       "~AmethystArmor@CUSTOM:AmethystArmor.legs"
     ],
     "ITEMS:minecraft:foot_armor": [
+      "~ExoskeletonBoots@CUSTOM:ExoskeletonBoots.boots",
       "~AmethystArmor@CUSTOM:AmethystArmor.boots"
     ],
     "ITEMS:minecraft:swords": [
@@ -694,6 +833,9 @@
     ],
     "ENTITIES:minecraft:arthropod": [
       "~DeathstalkerScorpion@CUSTOM:DeathstalkerScorpion"
+    ],
+    "ITEMS:bettercomplementations:exoskeleton_boots_repair_items": [
+      "~ExoskeletonBoots@CUSTOM:ScorpionExoskeleton"
     ]
   },
   "tab_element_order": {
@@ -709,7 +851,8 @@
       "GoldBarrel",
       "AmethsytBarrel",
       "DiamondBarrel",
-      "DeathstalkerScorpion"
+      "DeathstalkerScorpion",
+      "ExoskeletonBoots"
     ]
   },
   "language_map": {
@@ -744,7 +887,11 @@
       "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
       "item_group.bettercomplementations.better_complementations": "Better Complementations",
       "item.bettercomplementations.deathstalker_scorpion_spawn_egg": "Deathstalker Scorpion Spawn Egg",
-      "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion"
+      "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion",
+      "item.bettercomplementations.scorpion_stinger": "Scorpion Stinger",
+      "item.bettercomplementations.scorpion_exoskeleton": "Scorpion Exoskeleton",
+      "item.bettercomplementations.poison": "Poison",
+      "item.bettercomplementations.exoskeleton_boots_boots": "Exoskeleton Boots"
     }
   },
   "metadata": {
@@ -817,7 +964,20 @@
         "children": [
           {
             "name": "Deathstalker Scorpion",
-            "children": []
+            "children": [
+              {
+                "name": "Recipes",
+                "children": []
+              },
+              {
+                "name": "Items",
+                "children": []
+              },
+              {
+                "name": "Armor",
+                "children": []
+              }
+            ]
           }
         ]
       }

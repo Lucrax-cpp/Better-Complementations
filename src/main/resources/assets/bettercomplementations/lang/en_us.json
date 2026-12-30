@@ -29,5 +29,9 @@
   "item.bettercomplementations.diamond_barrel": "Diamond Barrel",
   "item_group.bettercomplementations.better_complementations": "Better Complementations",
   "item.bettercomplementations.deathstalker_scorpion_spawn_egg": "Deathstalker Scorpion Spawn Egg",
-  "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion"
+  "entity.bettercomplementations.deathstalker_scorpion": "Deathstalker Scorpion",
+  "item.bettercomplementations.scorpion_stinger": "Scorpion Stinger",
+  "item.bettercomplementations.scorpion_exoskeleton": "Scorpion Exoskeleton",
+  "item.bettercomplementations.poison": "Poison",
+  "item.bettercomplementations.exoskeleton_boots_boots": "Exoskeleton Boots"
 }

@@ -1,0 +1,22 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Brewing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Poison"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "brewingInputStack": "POTION:WATER",
+    "brewingIngredientStack": "CUSTOM:Poison",
+    "brewingReturnStack": "POTION:POISON",
+    "name": "poison_bottle_recipe",
+    "namespace": "mod"
+  }
+}

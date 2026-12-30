@@ -24,7 +24,7 @@ import net.mcreator.bettercomplementations.BettercomplementationsMod;
 public class BettercomplementationsModEntities {
 	public static final DeferredRegister<EntityType<?>> REGISTRY = DeferredRegister.create(Registries.ENTITY_TYPE, BettercomplementationsMod.MODID);
 	public static final DeferredHolder<EntityType<?>, EntityType<DeathstalkerScorpionEntity>> DEATHSTALKER_SCORPION = register("deathstalker_scorpion",
-			EntityType.Builder.<DeathstalkerScorpionEntity>of(DeathstalkerScorpionEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+			EntityType.Builder.<DeathstalkerScorpionEntity>of(DeathstalkerScorpionEntity::new, MobCategory.AMBIENT).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.notInPeaceful().sized(2.3f, 1.95f));
 

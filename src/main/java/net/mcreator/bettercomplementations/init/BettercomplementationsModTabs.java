@@ -37,12 +37,15 @@ public class BettercomplementationsModTabs {
 				tabData.accept(BettercomplementationsModBlocks.AMETHYST_BARREL.get().asItem());
 				tabData.accept(BettercomplementationsModBlocks.DIAMOND_BARREL.get().asItem());
 				tabData.accept(BettercomplementationsModItems.DEATHSTALKER_SCORPION_SPAWN_EGG.get());
+				tabData.accept(BettercomplementationsModItems.EXOSKELETON_BOOTS_BOOTS.get());
 			}).build());
 
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
 			tabData.accept(BettercomplementationsModItems.DEATHSTALKER_SCORPION_SPAWN_EGG.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+			tabData.accept(BettercomplementationsModItems.POISON.get());
 		}
 	}
 }

@@ -37,6 +37,11 @@ public class BettercomplementationsModBrewingRecipes implements IModPlugin {
 		potion2.set(DataComponents.POTION_CONTENTS, new PotionContents(BettercomplementationsModPotions.BLESSED_WATER));
 		brewingRecipes.add(factory.createBrewingRecipe(List.copyOf(ingredientStack), potion.copy(), potion2.copy(), Identifier.parse("bettercomplementations:blessed_water_recipe")));
 		ingredientStack.clear();
+		ingredientStack.add(new ItemStack(BettercomplementationsModItems.POISON.get()));
+		potion.set(DataComponents.POTION_CONTENTS, new PotionContents(Potions.WATER));
+		potion2.set(DataComponents.POTION_CONTENTS, new PotionContents(Potions.POISON));
+		brewingRecipes.add(factory.createBrewingRecipe(List.copyOf(ingredientStack), potion.copy(), potion2.copy(), Identifier.parse("bettercomplementations:poison_bottle_recipe")));
+		ingredientStack.clear();
 		registration.addRecipes(RecipeTypes.BREWING, brewingRecipes);
 	}
 }
